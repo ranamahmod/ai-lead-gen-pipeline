@@ -1,6 +1,6 @@
 # AI Lead Gen Pipeline
 
-An end-to-end outbound lead generation system. Feed it a list of prospects, and the AI agent researches each one, writes a hyper-personalized cold email, and pushes them directly into your GoHighLevel pipeline for follow-up.
+I built an AI agent that takes a list of prospects, researches each one, and writes a fully personalized cold email — not a fill-in-the-blank template, but a unique email based on their company, role, and context. It then pushes each contact straight into GoHighLevel with the email logged and the pipeline stage set automatically.
 
 ---
 
